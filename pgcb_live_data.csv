@@ -1,4 +1,5 @@
 datetime,generation_mw,demand_mw,load_shedding,gas,liquid_fuel,coal,hydro,solar,wind,india_bheramara_hvdc,india_tripura,india_adani,nepal,remarks
+12/30/26 21:00,11447,,,4480,130,4248,46,0,0,284,895,118,1246,0
 12/30/26 20:00,11714,,,4508,177,4421,46,0,0,270,895,118,1279,0
 12/30/26 19:30,11881,,,4568,183,4510,46,0,0,268,894,122,1290,0
 12/30/26 19:00,12026,,,4518,215,4659,46,0,0,273,895,116,1304,0
